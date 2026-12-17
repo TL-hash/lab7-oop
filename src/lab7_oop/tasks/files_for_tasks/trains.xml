@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<trains><train><destination>Ставрополь</destination><number>345</number><departure_time>12:50</departure_time></train><train><destination>Москва</destination><number>123</number><departure_time>15:30</departure_time></train></trains>
